@@ -1,0 +1,5 @@
+Data,ADF Statistic,P-value,Lag,Kesimpulan
+Original,-2.117343660716741,0.23759805709709797,12,Belum stasioner
+First Differencing,-2.783615614529181,0.06065254300084048,12,Belum stasioner
+Seasonal Differencing,-2.5925141837560797,0.09455432475084136,2,Belum stasioner
+First + Seasonal Differencing,-5.511295313974775,1.9694380129732184e-06,11,Stasioner

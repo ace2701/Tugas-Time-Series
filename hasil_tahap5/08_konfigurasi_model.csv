@@ -1,0 +1,3 @@
+Model,Input,Hidden Layer,Activation,Output,Optimizer,Learning Rate,Loss,Batch Size,Max Epoch,Early Stopping,Percobaan
+MLP,6 lag,"64, 32 neuron",ReLU,1 neuron,Adam,0.001,MSE,16,150,Patience 20,3
+LSTM,"6 lag, 1 fitur",32 LSTM units + 16 Dense,tanh pada LSTM; ReLU pada Dense,1 neuron,Adam,0.001,MSE,16,150,Patience 20,3
